@@ -188,3 +188,8 @@ Retrieval components sit behind `Protocol` bases (`Embedder`, `VectorStore`, `Re
 </picture>
 
 Exact models: `gemini-embedding-001` for embeddings, `cross-encoder/ms-marco-MiniLM-L-6-v2` for reranking.
+
+
+## Author
+
+Built by [Krish Parekh](https://krishparekhdev.com), AI Engineer, Melbourne.
